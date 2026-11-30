@@ -15,6 +15,15 @@ themes:
   - whole-life-carbon
 clients:
   - desnz
+# Published 30 November 2026. Only outputs Martin co-authored belong here,
+# the rule he set on 16 Nov 2026; he is the eighth of the nine authors on
+# the final report, so it qualifies. The publication record alongside it is
+# _publications/hsu-2026-global-whole-life-carbon-tracker.md, which the page
+# also picks up automatically through `projects`.
+outputs:
+- title: "Global Whole Life Carbon Tracker"
+  note: "Final report · UK Department for Energy Security and Net Zero, 2026"
+  url: "https://www.gov.uk/government/publications/global-whole-life-carbon-tracker"
 people:
   - martin-roeck
   - zuhaib-batra
@@ -39,6 +48,23 @@ related:
 
      TO CHECK: the hero image is 547x365, which is small for a full-width
      hero and will look soft. A larger original would be better. -->
+
+<h2>The report is out</h2>
+
+<p>The final report was published by DESNZ on
+<strong>30 November 2026</strong>. It estimates that new building
+construction accounts for roughly <strong>2.5 to 4.5 billion tonnes of CO₂
+equivalent each year</strong>, with concrete, masonry and steel making up
+around <strong>80 per cent</strong> of the embodied emissions it covers.</p>
+
+<p>The estimates depend on modelling assumptions and on the data that
+exists, and the report is explicit that they show broad patterns and
+priorities rather than precise national emissions inventories. The width of
+that range is itself a finding: it marks where the evidence is thin.
+<a href="/news/2026/global-whole-life-carbon-tracker-published/">More on what
+it found</a>, or read
+<a href="/publications/hsu-2026-global-whole-life-carbon-tracker/">the
+record</a>.</p>
 
 <h2>Context</h2>
 
