@@ -30,6 +30,12 @@ email: office@riselabs.at
 linkedin: "https://www.linkedin.com/company/riseregenerate/"
 bluesky: "https://bsky.app/profile/riselabs.at"
 scholar: "https://scholar.google.com/citations?user=v0Pwb1cAAAAJ&hl=de"
+# RISE's own profile in the Nature Index, which is an institutional record
+# rather than a personal one like `scholar` above. It lives here, beside the
+# other profile URLs, so that it can be changed in one place; /publications/
+# is the only page that uses it today. Blank it and the sentence that cites
+# it disappears.
+nature_index: "https://www.nature.com/nature-index/institution-outputs/austria/institute-for-regenerative-spatial-system-science-rise/69b77f71b77c3a8ad80a742a"
 
 # The picture shown when a page is shared on LinkedIn, Bluesky or anywhere
 # else that reads Open Graph. jekyll-seo-tag turns this into an absolute
