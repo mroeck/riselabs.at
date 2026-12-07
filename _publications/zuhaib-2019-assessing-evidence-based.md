@@ -30,8 +30,8 @@ and staged retrofit approaches to improve the building energy performance of
 an existing building to a nearly zero-energy building (nZEB) level with
 improved comfort and optimal life-cycle costs. The novel developed
 methodological framework is applied to a university building built in 1975
-(partially retrofit in 2005) that is expected to be completely retrofitted in
-2020. A set of scenarios are analysed for the case study building using a
+(partially retrofit in 2005) that is expected to be completely retrofitted
+in 2020. A set of scenarios are analysed for the case study building using a
 combination of retrofit measures towards achieving the cost-optimal
 non-dominated solutions (Pareto front) based on multiple-objective
 optimisation for the decision-maker. The results highlight that a single-step

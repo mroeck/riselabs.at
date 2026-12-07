@@ -988,6 +988,33 @@ for f in sorted(SITE.rglob("*.md")):
               "will render as visible text. Move it to column 0, or write the "
               "content as HTML and drop the markdown=\"1\".")
 
+    # A line that begins with a year and a full stop is an ordered-list
+    # marker to kramdown, not prose. `2023. Reaching climate neutrality...`
+    # opens an <ol start="2023">, which silently cuts the paragraph or the
+    # bullet in two: the reader sees a sentence end early and a fragment
+    # begin on its own row, with nothing wrong in the source to point at.
+    #
+    # Found on 7 Dec 2026 on two live pages at once - the Agora project page,
+    # where a bullet had become two list items, and the Zuhaib 2019 abstract,
+    # where a sentence about a 2020 retrofit broke mid-clause. Both were
+    # invisible in the markdown and obvious on the rendered page.
+    #
+    # Only years are flagged, 1800 to 2099, because a real ordered list
+    # starts from a small number and a wrapped line almost never begins with
+    # one. Comments are blanked first: a date at the start of a line inside a
+    # note is not rendered and is not a problem.
+    _nolist = re.sub(r"<!--.*?-->", lambda m: re.sub(r"[^\n]", " ", m.group(0)), body, flags=re.S)
+    _nolist = re.sub(r"\{%-?\s*comment\s*-?%\}.*?\{%-?\s*endcomment\s*-?%\}",
+                     lambda m: re.sub(r"[^\n]", " ", m.group(0)), _nolist, flags=re.S)
+    for i, line in enumerate(_nolist.split("\n"), 1):
+        mo = re.match(r"\s*((?:18|19|20)\d\d)\.\s+\S", line)
+        if mo:
+            P("markdown", str(rel),
+              f"line {i}: starts with '{mo.group(1)}.', which kramdown reads as "
+              "an ordered-list marker and not as prose. It will split the "
+              "paragraph or bullet in two on the page. Rewrap the line so the "
+              "year is not the first thing on it.")
+
     # Pure-layout page living as markdown.
     stripped = re.sub(r"<!--.*?-->", "", body, flags=re.S)
     stripped = re.sub(r"\{%.*?%\}", "", stripped, flags=re.S)
