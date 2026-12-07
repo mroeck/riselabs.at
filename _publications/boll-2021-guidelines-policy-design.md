@@ -63,8 +63,9 @@ public policies are needed to provide incentives or requirements for private
 investors to take investment decisions considering both the individual’s and
 society’s perspectives. These ENEFIRST policy guidelines are a timely addition
 to the Recommendation and guidelines on Energy Efficiency First: from
-principles to practice by the European Commission, published on September 28,
-2021. They are complementary by providing a clear focus on the buildings
+principles to practice by the European Commission, published on
+September 28, 2021. They are complementary by providing a clear focus on the
+buildings
 sector, one of the key areas where progress is lacking to achieve 2050
 decarbonisation targets. The Fit-for-55 package, proposing ambitious pathways
 to strengthen EU legislation to reach the climate target of reducing net

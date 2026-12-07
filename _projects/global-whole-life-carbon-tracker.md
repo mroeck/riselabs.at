@@ -23,7 +23,12 @@ clients:
 outputs:
 - title: "Global Whole Life Carbon Tracker"
   note: "Final report · UK Department for Energy Security and Net Zero, 2026"
-  url: "https://www.gov.uk/government/publications/global-whole-life-carbon-tracker"
+  # Our own record, not gov.uk (Martin, 7 Dec 2026). The record carries the
+  # authors, the DOI, the abstract and the caveat, and links on to GOV.UK and
+  # Zenodo from there; sending a reader straight out skips all of it and
+  # leaves the site. Same reasoning as the WLC Scenario Explorer output on
+  # the EU buildings project, which points at /tools/ rather than KU Leuven.
+  url: /publications/hsu-2026-global-whole-life-carbon-tracker/
 people:
   - martin-roeck
   - zuhaib-batra
@@ -48,23 +53,6 @@ related:
 
      TO CHECK: the hero image is 547x365, which is small for a full-width
      hero and will look soft. A larger original would be better. -->
-
-<h2>The report is out</h2>
-
-<p>The final report was published by DESNZ on
-<strong>30 November 2026</strong>. It estimates that new building
-construction accounts for roughly <strong>2.5 to 4.5 billion tonnes of CO₂
-equivalent each year</strong>, with concrete, masonry and steel making up
-around <strong>80 per cent</strong> of the embodied emissions it covers.</p>
-
-<p>The estimates depend on modelling assumptions and on the data that
-exists, and the report is explicit that they show broad patterns and
-priorities rather than precise national emissions inventories. The width of
-that range is itself a finding: it marks where the evidence is thin.
-<a href="/news/2026/global-whole-life-carbon-tracker-published/">More on what
-it found</a>, or read
-<a href="/publications/hsu-2026-global-whole-life-carbon-tracker/">the
-record</a>.</p>
 
 <h2>Context</h2>
 
@@ -116,3 +104,43 @@ something to aim at.
   against a 1.5 °C aligned material emissions pathway.
 
 </div>
+
+<h2>Insights</h2>
+
+The final report was published by DESNZ on 30 November 2026.
+
+<div class="findings" markdown="1">
+
+- **New construction emits billions of tonnes a year, and the range is wide
+  on purpose.** Building new accounts for roughly 2.5 to 4.5 billion tonnes
+  of CO₂ equivalent annually. The gap between those two numbers is not
+  imprecision to be tidied away later; it is the honest width of what the
+  available data supports, and it marks where better evidence would change
+  the answer.
+- **Three materials carry most of the weight.** Concrete, masonry and steel
+  together account for around 80% of the embodied emissions the analysis
+  covers. That concentration is useful news: it means material
+  decarbonisation policy has a small number of places to aim at rather than
+  a long tail.
+- **Neither top-down nor bottom-up data reaches around the world on its
+  own.** Combining bottom-up archetype modelling with top-down material and
+  economic datasets is what makes a global estimate possible at all, and the
+  combination is what surfaces regional patterns and material hotspots that
+  either method alone would miss.
+- **The gaps are a finding, not a footnote.** The work maps where the
+  evidence runs out as deliberately as it maps emissions, which is what lets
+  it say where better material and emissions data would actually change a
+  decision.
+- **These are patterns and priorities, not inventories.** The estimates
+  depend on modelling assumptions and on what data happens to exist, and the
+  report says so in its own summary. Read as national emissions inventories
+  they would mislead; read as a first global baseline they show where to
+  look next.
+
+</div>
+
+<p>More on what it found in the
+<a href="/news/2026/global-whole-life-carbon-tracker-published/">news
+item</a>, or go to
+<a href="/publications/hsu-2026-global-whole-life-carbon-tracker/">the
+publication record</a> for the authors, the DOI and the report itself.</p>

@@ -88,9 +88,9 @@ that policy framework could look like.
 - **Embodied carbon is now most of a new building's footprint.** Producing
   steel, concrete and brick, and processing them on site, currently accounts
   for up to 90% of the life cycle CO₂ emissions of a new building. In Germany
-  these embodied emissions came to roughly 73 million tonnes CO₂-equivalent in
-  2023. Reaching climate neutrality efficiently means avoiding almost all of
-  them by 2045.
+  these embodied emissions came to roughly 73 million tonnes CO₂-equivalent
+  in 2023. Reaching climate neutrality efficiently means avoiding almost all
+  of them by 2045.
 - **Switching materials is what creates the business case for industry.**
   Moving to climate-friendly building materials gives producers a long-term
   commercial basis for investing in near-zero production technology, which

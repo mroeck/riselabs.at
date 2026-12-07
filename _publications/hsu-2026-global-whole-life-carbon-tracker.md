@@ -55,13 +55,22 @@ including those from producing and using construction materials.
 
 <div class="findings" markdown="1">
 
-- New building construction accounts for roughly **2.5 to 4.5 billion tonnes
-  of CO₂ equivalent each year**.
-- **Concrete, masonry and steel** make up around **80 per cent** of the
-  embodied emissions covered by the analysis.
-- Combining several data sources and modelling approaches surfaces regional
-  emission patterns, material hotspots, and the gaps in the evidence that
-  currently exists.
+- **New construction emits 2.5 to 4.5 billion tonnes of CO₂ equivalent a
+  year.** The width of that range is deliberate. It is what the available
+  data supports rather than a figure awaiting refinement, and it marks where
+  better evidence would change the answer.
+- **Concrete, masonry and steel account for around 80% of it.** That is the
+  share of the embodied emissions the analysis covers, and the concentration
+  is useful: material decarbonisation policy has a few places to aim at
+  rather than a long tail of small ones.
+- **A global estimate needs both kinds of data at once.** Bottom-up
+  archetype modelling and top-down material and economic datasets each leave
+  parts of the world uncovered. Combined, they surface regional emission
+  patterns and material hotspots that neither reaches alone.
+- **Where the evidence runs out is mapped as carefully as the emissions.**
+  The gaps are a result of the work rather than a limitation noted at the
+  end, and they are what let the report say where better data would change a
+  decision.
 
 </div>
 
