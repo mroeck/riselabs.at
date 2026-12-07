@@ -2,7 +2,14 @@
 title: "Dr. Martin Röck"
 name: "Dr. Martin Röck"
 role: "Founding Director and Lead Scientist"
-tagline: "Building decarbonisation is not a mere technical problem. It's a challenge of changing the system of spatial production and use towards regenerative practices."
+# Martin's own wording, revised by him on 7 Dec 2026 and reproduced exactly.
+# It replaces: "Building decarbonisation is not a mere technical problem.
+# It's a challenge of changing the system of spatial production and use
+# towards regenerative practices." (his wording of 30 Oct 2026). Three
+# changes, all his: "Deep decarbonisation for buildings" for "Building
+# decarbonisation", "evolving" for "changing", "our system of spatial
+# production" for "the system of spatial production and use".
+tagline: "Deep decarbonisation for buildings is not a mere technical problem. It's a challenge of evolving our system of spatial production towards regenerative practices."
 group: rise
 affil: "RISE, GBDI"
 cite: "Röck M"   # how the name appears in author lists; underlined automatically
