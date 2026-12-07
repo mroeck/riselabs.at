@@ -15,6 +15,7 @@ featured: true
 people:
   - martin-roeck
 partners:
+  - rise
   - ku-leuven
   - tu-graz
   - ramboll

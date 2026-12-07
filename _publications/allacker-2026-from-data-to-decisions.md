@@ -9,6 +9,7 @@ url_external: "https://www.indicatedata.com/resources/deliverable-65-the-final-p
 people:
   - martin-roeck
 partners:
+  - rise
   - ku-leuven
   - smith-innovation
   - bpie

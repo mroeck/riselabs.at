@@ -8,6 +8,7 @@ doi: "10.5281/zenodo.21105104"
 people:
   - martin-roeck
 partners:
+  - rise
   - ku-leuven
   - bpie
   - smith-innovation

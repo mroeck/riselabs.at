@@ -11,6 +11,7 @@ people:
 projects:
   - reliving-scaling-renovation
 partners:
+  - rise
   - velux
   - bpie
   - no-objectives

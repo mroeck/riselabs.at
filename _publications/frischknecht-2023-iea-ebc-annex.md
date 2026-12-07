@@ -6,6 +6,8 @@ year: 2023
 doi: "10.3217/978-3-85125-953-7"
 people:
   - martin-roeck
+partners:
+  - rise
 projects:
   - iea-ebc-annex-72
 thumbnail: /assets/img/pubs/frischknecht-2023-iea-ebc-annex-title.webp

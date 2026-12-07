@@ -7,6 +7,8 @@ journal: "Journal of Cleaner Production"
 doi: "10.1016/j.jclepro.2022.135422"
 people:
   - martin-roeck
+partners:
+  - rise
 projects:
   - iea-ebc-annex-72
 thumbnail: /assets/img/pubs/soustverdaguer-2023-using-systematic-building.webp
