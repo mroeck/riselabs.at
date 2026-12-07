@@ -1,4 +1,11 @@
 ---
+# Taken off the site on 7 Dec 2026: Martin asked for the news section to
+# carry no report announcements, since a report already appears as a
+# publication and the post only repeated it. The file stays so this is
+# reversible - delete this `published` line to bring it back. The four taken
+# down together were the four posts with `type: output`; see
+# docs/10-retired-output-posts.md.
+published: false
 layout: post
 type: output
 projects:
