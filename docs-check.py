@@ -494,11 +494,23 @@ for slug in coll["publications"]:
 for slug in coll["partners"]:
     pages.add(f"/partners/{slug}/")
 
-# posts, whose permalink is /news/:year/:title/ - the filename carries both
-for slug in posts:
+# posts, whose permalink is /news/:year/:title/ - the filename carries both.
+#
+# An unpublished post goes to `hidden_pages` rather than `pages`, which it
+# did not until 7 Dec 2026. `posts` keeps unpublished files, unlike `coll`,
+# so every retired post's URL was being counted as a page that exists: a
+# link to one validated here and 404'd on the site, silently, which is the
+# worst of both. The four `type: output` posts retired that day each had
+# inbound links, and nothing said so.
+#
+# `hidden_pages` rather than an outright problem, because that is the
+# treatment this file already chose for a link to an unpublished page: a
+# note, since the link may be deliberate and behind a flag.
+for slug, (fm, _b, _f) in posts.items():
     m = re.match(r"(\d{4})-\d{2}-\d{2}-(.+)", slug)
     if m:
-        pages.add(f"/news/{m.group(1)}/{m.group(2)}/")
+        url = f"/news/{m.group(1)}/{m.group(2)}/"
+        (hidden_pages if fm.get("published") is False else pages).add(url)
 
 link_re = re.compile(r"""['"](/[A-Za-z0-9._/\-]*)['"]\s*\|\s*relative_url""")
 for p, t in all_text:
