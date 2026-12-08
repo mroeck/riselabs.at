@@ -10,6 +10,7 @@ people:
   - zuhaib-batra
   - martin-roeck
 partners:
+  - rise
   - epfl
 projects:
   - global-building-data-initiative

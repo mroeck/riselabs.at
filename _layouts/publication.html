@@ -42,8 +42,23 @@ layout: default
   {% include projectlist.html projects=projs %}
   {%- endif %}
 
+  {%- comment -%}
+    "Partners", not "Affiliations" (Martin, 7 Dec 2026), which makes this
+    heading the same word the project pages use for the same block and the
+    same include. The reasoning there, from 31 Oct 2026, applies here too:
+    "Partners" is already the site's word for these organisations, the page
+    it links to is /partners/, and the link at the foot of the block says
+    "All partners". A publication reading "Affiliations" and a project
+    reading "Partners" over the identical list of logos was the only thing
+    separating them.
+
+    RISE itself is now first in the list on every core publication, which it
+    was on none of them before. `partners.html` has had a branch for the
+    `rise` key all along, rendering the logo and linking home; nothing had
+    ever used it here.
+  {%- endcomment -%}
   {%- if page.partners.size > 0 %}
-  <h2>Affiliations</h2>
+  <h2>Partners</h2>
   {% include partners.html keys=page.partners %}
   {%- endif %}
 

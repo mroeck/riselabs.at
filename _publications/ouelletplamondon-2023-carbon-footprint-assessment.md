@@ -7,6 +7,8 @@ journal: "Journal of Cleaner Production"
 doi: "10.1016/j.jclepro.2023.136834"
 people:
   - martin-roeck
+partners:
+  - rise
 projects:
   - iea-ebc-annex-72
 thumbnail: /assets/img/pubs/ouelletplamondon-2023-carbon-footprint-assessment.webp

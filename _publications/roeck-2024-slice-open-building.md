@@ -7,6 +7,8 @@ journal: "Sustainable Production and Consumption"
 doi: "10.1016/j.spc.2024.01.005"
 people:
   - martin-roeck
+partners:
+  - rise
 projects:
   - analysis-of-life-cycle-greenhouse
   - supporting-the-development-of-a

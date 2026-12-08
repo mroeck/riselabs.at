@@ -7,6 +7,8 @@ journal: "Zenodo"
 doi: "10.5281/zenodo.8366478"
 people:
   - martin-roeck
+partners:
+  - rise
 projects:
   - supporting-the-development-of-a
 thumbnail: /assets/img/pubs/roeck-2023-slice-hotspot-analysis.webp

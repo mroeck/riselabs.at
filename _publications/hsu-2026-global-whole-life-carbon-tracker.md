@@ -9,6 +9,7 @@ url_external: "https://www.gov.uk/government/publications/global-whole-life-carb
 people:
   - martin-roeck
 partners:
+  - rise
   - ucl
   - bpie
   - arup

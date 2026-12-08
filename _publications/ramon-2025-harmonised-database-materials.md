@@ -8,6 +8,7 @@ doi: "10.48804/VXJUEW"
 people:
   - martin-roeck
 partners:
+  - rise
   - ku-leuven
   - tu-graz
   - ramboll

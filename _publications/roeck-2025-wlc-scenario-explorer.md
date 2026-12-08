@@ -17,6 +17,7 @@ summary: "Explore whole life carbon scenarios for the EU building stock to 2050:
 people:
   - martin-roeck
 partners:
+  - rise
   - ku-leuven
   - tu-graz
 projects:

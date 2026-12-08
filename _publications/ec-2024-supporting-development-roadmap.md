@@ -8,6 +8,7 @@ doi: "10.2779/849252"
 people:
   - martin-roeck
 partners:
+  - rise
   - ku-leuven
   - ramboll
   - bpie

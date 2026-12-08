@@ -8,6 +8,7 @@ doi: "10.59117/20.500.11822/49531"
 people:
   - martin-roeck
 partners:
+  - rise
   - unep
 projects:
   - global-status-report-for-buildings

@@ -8,6 +8,7 @@ doi: "10.5281/zenodo.8378938"
 people:
   - martin-roeck
 partners:
+  - rise
   - epfl
 projects:
   - global-building-data-initiative

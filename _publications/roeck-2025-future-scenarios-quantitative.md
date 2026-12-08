@@ -8,6 +8,7 @@ url_external: "https://c.ramboll.com/hubfs/RMC/Content/D4-1_Future-Scenarios.pdf
 people:
   - martin-roeck
 partners:
+  - rise
   - ku-leuven
   - tu-graz
   - iiasa

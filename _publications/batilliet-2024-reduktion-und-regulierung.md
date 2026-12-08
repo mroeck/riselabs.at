@@ -10,6 +10,7 @@ people:
 projects:
   - agora-leitmaerkte-embodied-carbon
 partners:
+  - rise
   - agora-industrie
   - ifeu
   - ramboll

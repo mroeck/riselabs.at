@@ -8,6 +8,7 @@ doi: "10.1016/j.jenvman.2024.122915"
 people:
   - martin-roeck
 partners:
+  - rise
   - ku-leuven
   - tu-graz
   - ramboll
