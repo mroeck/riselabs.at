@@ -23,10 +23,30 @@ permalink: /publications/
 <!-- Nothing here is edited by hand. Each publication is a file in
      _publications/ and gets its own page. -->
 
+{%- comment -%}
+  The Nature Index link is a second sentence rather than a third item in the
+  first one, and that is deliberate (Martin asked for it on 4 Dec 2026,
+  alongside Scholar and ORCID).
+
+  Scholar and ORCID are Martin's own profiles and they are full publication
+  lists, which is what the first sentence promises. The Nature Index entry is
+  neither: it is RISE as an institution, and it counts only papers in the
+  journals the index tracks, over a rolling twelve-month window - two
+  articles, when this was added. Listing it as a third "full list" would
+  describe it as something it is not, and would invite a reader to wonder
+  where the rest went.
+
+  Guarded like the footer's social links, so emptying the key in _config.yml
+  removes the sentence rather than leaving a link to nowhere.
+{%- endcomment -%}
 <p class="muted">Full lists via
 <a href="{{ site.scholar }}">Google Scholar</a> and
 <a href="https://orcid.org/0000-0003-2940-1230">ORCID</a>.
-Open access or available on request.</p>
+Open access or available on request.
+{%- if site.nature_index and site.nature_index != "" %}
+RISE is also profiled in the
+<a href="{{ site.nature_index }}">Nature Index</a>.
+{%- endif %}</p>
 
 {%- comment -%}
   M1: one control row. The filter box takes the width that is left and the
