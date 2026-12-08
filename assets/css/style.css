@@ -682,14 +682,6 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5rem 0; }
 
 .cols h3 { margin-top: 0; }
 
-.cols .num {
-  display: block;
-  color: var(--accent);
-  font-weight: 600;
-  font-size: .88rem;
-  margin-bottom: .35rem;
-}
-
 /* ---------- entry lists (projects, publications, news) ---------- */
 
 .entrylist ul { list-style: none; padding: 0; margin: 0 0 1.5rem; }
@@ -877,7 +869,6 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5rem 0; }
 
 .projects .sum,
 .openings .sum { margin: 0; color: var(--ink-soft); font-size: .95rem; }
-.projects .role { margin: .3rem 0 0; font-size: .88rem; color: var(--ink-soft); }
 
 /* key facts on a project page */
 .facts {
@@ -928,12 +919,6 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5rem 0; }
 .site-footer .foot-navhead + ul a,
 .foot-nav a, .site-footer .foot-navhead + p a { font-size: .92rem; }
 .opening-facts dd strong { color: var(--ink); }
-
-/* The citation lives as the last row of the facts box. It is smaller than the
-   rows above because it is reference material rather than a fact to scan, and
-   the copy button the script adds sits under it on its own line. */
-.facts-cite { font-size: .86rem; line-height: 1.5; color: var(--ink-soft); }
-.facts-cite .citeas-copy { display: block; margin-top: .55rem; }
 
 /* ---------------------------------------------------- project page header */
 /* The project image sits behind the title. It reuses the home hero's frame
@@ -1293,17 +1278,6 @@ body.portraits-bw .person-head .portrait img {
 }
 
 .person-links { margin: .9rem 0 0; font-size: .9rem; display: flex; flex-wrap: wrap; gap: 1rem; }
-
-/* the lessons list, ported from the personal site */
-.lessons { margin: 1.5rem 0 0; }
-.lessons dt { font-weight: 600; font-size: 1rem; margin-top: 1.7rem; }
-.lessons dt:first-child { margin-top: 0; }
-.lessons dd {
-  margin: .3rem 0 0;
-  padding-left: .95rem;
-  border-left: 2px solid var(--rule);
-  color: var(--ink-soft);
-}
 
 /* ---------- partners ---------- */
 
@@ -1879,66 +1853,8 @@ body.surfaces-gradient .cta-band {
   font-size: .9em;
 }
 
-/* ---------- services ---------- */
-
-/* each service is a two-column block: the offer, and the proof beside it */
-.svc-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 15rem;
-  gap: 3rem;
-  align-items: start;
-}
-
 @media (max-width: 52rem) {
   .svc-grid { grid-template-columns: 1fr; gap: 1.6rem; }
-}
-
-.service .eyebrow a {
-  color: inherit;
-  text-decoration: none;
-  border-bottom: 1px solid rgba(249, 45, 132, .4);
-}
-.service .eyebrow a:hover { border-bottom-color: var(--accent); }
-
-.svc-main h2 { margin: 0 0 .5rem; font-size: 1.45rem; letter-spacing: -0.02em; }
-
-.svc-lede {
-  font-size: 1.08rem;
-  font-weight: 500;
-  margin: 0 0 1.1rem;
-  max-width: 44ch;
-}
-
-.svc-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  max-width: 48ch;
-}
-
-.svc-list li {
-  position: relative;
-  padding-left: 1.15rem;
-  margin-bottom: .4rem;
-  color: var(--ink-soft);
-}
-
-.svc-list li::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: .72em;
-  width: .42rem;
-  height: 1px;
-  background: var(--accent);
-}
-
-.svc-note { margin-top: 1rem; max-width: 46ch; font-style: italic; }
-
-/* the proof column */
-.svc-side {
-  border-left: 1px solid var(--rule);
-  padding-left: 1.4rem;
 }
 
 @media (max-width: 52rem) {
@@ -1948,21 +1864,6 @@ body.surfaces-gradient .cta-band {
     padding: 1.1rem 0 0;
   }
 }
-
-.svc-label {
-  font-size: .76rem;
-  font-weight: 600;
-  letter-spacing: .07em;
-  text-transform: uppercase;
-  color: var(--ink-soft);
-  margin: 0 0 .3rem;
-}
-
-.svc-side p + .svc-label { margin-top: 1.5rem; }
-
-.svc-example { margin: 0 0 .35rem; font-weight: 500; line-height: 1.35; }
-.svc-example a { text-decoration: none; }
-.svc-example a:hover { text-decoration: underline; }
 
 /* ---------- testimonials ---------- */
 
@@ -2294,9 +2195,6 @@ table.listing td.t-partner .t-logo,
 .tool-links { display: flex; gap: 1rem; margin-top: .6rem; }
 .tool-links a { font-size: .82rem; font-weight: 500; }
 
-/* a second affiliation under the role line on a person page */
-.person-also { margin: .35rem 0 0; max-width: 46ch; }
-
 /* ---------- project grid ---------- */
 
 .pgrid {
@@ -2332,13 +2230,6 @@ table.listing td.t-partner .t-logo,
    that away. Portraits of people stay centred, below, because faces sit
    in the middle of the frame. */
 .pcard-img img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top left; }
-
-/* a project without a picture yet keeps the grid even rather than collapsing */
-.pcard-img-empty { background: var(--surface); position: relative; }
-.pcard-img-empty::after {
-  content: ""; position: absolute; inset: 0;
-  background: linear-gradient(135deg, transparent 0%, var(--surface-2) 100%);
-}
 .pgrid a:hover .pcard-img { border-color: var(--accent); }
 
 /* Q1.2, 4 Nov 2026. These three rules now say what a project card actually
@@ -2389,16 +2280,6 @@ table.listing td.t-partner .t-logo,
 .themebar button.on {
   background: var(--accent); border-color: var(--accent);
   color: var(--btn-ink); font-weight: 600;
-}
-/* Two bars above the publications list, one filtering and one sorting, are
-   two rows of chips that look alike. The label says which is which; on the
-   projects page there is only one bar and no label, and nothing changes. */
-.themebar-label {
-  align-self: center; font-size: .84rem; color: var(--ink-soft);
-  margin-right: .15rem;
-  /* the two labels are different words, so the chips after them would start
-     at two different x positions; this lines the rows up */
-  min-width: 2.6rem;
 }
 @media (max-width: 30rem) { .themebar-label { flex: 0 0 100%; margin: 0; } }
 
@@ -2590,7 +2471,6 @@ body.photo-mono .pcard-img.no-tone::after { content: none; }
      loaded, so the colour is only ever seen while the image is still
      arriving, and white flashed against the dark theme. */
 }
-.xfield-img-empty { background: var(--surface); }
 
 .xfield h3 { margin: 0 0 .55rem; font-size: 1.3rem; }
 .xlede { margin: 0 0 1rem; font-size: 1.02rem; line-height: 1.55; }
