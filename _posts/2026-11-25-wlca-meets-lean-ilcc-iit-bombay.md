@@ -28,10 +28,13 @@ summary: "At the 9th Indian Lean Construction Conference, we asked a hall of stu
      rounded here. The site had nothing about ILCC 2026 at all, which is the
      gap this fills: the record stopped at the IGBC Congress in October.
 
-     Not verified, and deliberately not written as though it were: what the
-     "more than 100" figure counts (registered, attending, polled), and
-     whether the poll percentages are of everyone present or only those who
-     answered each question. The post says what GBDI said and no more. -->
+     The percentages are of those who answered each question, not of
+     everyone in the room (Martin, 8 Dec 2026), and the body says so once
+     rather than hedging every figure.
+
+     Still unverified, and deliberately not written as though it were: what
+     the "more than 100" counts - registered, attending, or polled. The
+     body says "took part", which is GBDI's own word and claims no more. -->
 
 How can **lean construction** push whole life carbon into everyday design
 decisions? That was the question at **"WLCA meets Lean"**, our workshop at
@@ -43,15 +46,17 @@ Martin introduced the Global Building Data Initiative, whole life carbon
 assessment and **openBDF**, our open format for building carbon data. Zuhaib
 Batra connected lean practice to carbon and then ran the interactive half,
 where participants used live polls on their phones to match openBDF data
-attributes to the lean practices those attributes could support.
+attributes to the lean practices those attributes could support. The figures
+below are shares of those who answered each question.
 
 <h2>What the room said</h2>
 
 <div class="findings" markdown="1">
 
 - **Carbon is still at the edge of the decision.** Asked how often carbon
-  enters project decisions, the room averaged 2.5 out of 5, and only 18%
-  chose 4 or 5. That is the honest starting point, from people who build.
+  enters project decisions, those answering averaged 2.5 out of 5, and only
+  18% chose 4 or 5. That is the honest starting point, from people who
+  build.
 - **Lean practice is already there, unevenly.** 62% use 5S and 53% use the
   Last Planner® System, while Target Value Design stands at 9% and
   set-based design at 8%. The two least used are the two where a carbon
