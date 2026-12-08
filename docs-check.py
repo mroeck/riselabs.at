@@ -144,6 +144,14 @@ for slug, (fm, body, f) in posts.items():
         for v in vals:
             if v in coll[target]:
                 continue
+            # `rise` is a partner key with no partner file, by design -
+            # partners.html writes that tile itself. The collections loop
+            # above has exempted it all along; this loop had not, so the
+            # same front matter passed on a publication and failed on a
+            # post. Found on 8 Dec 2026 by a post that listed RISE among
+            # its partners, which publications had been doing since 7 Dec.
+            if target == "partners" and v == "rise":
+                continue
             # Same distinction the collections loop above makes, which this
             # loop was missing until 22 Nov 2026: a file that exists but is
             # unpublished is not a file that is absent, and saying "has no
