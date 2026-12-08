@@ -1,51 +1,70 @@
-# Report announcements taken off the news section
+# Report announcements in the news section
 
-Martin, 7 December 2026: the news section carries no report announcements.
-A report already appears as a publication, and the post only said the same
-thing in a second place.
+**Current rule, 8 December 2026: the news section carries announcements of
+new papers, reports and project updates.** Keep them brief and link out to
+the project and publication pages rather than restating them.
 
-Four posts came down. All four were the site's entire stock of
-`type: output`; every other type was left alone.
+This file used to say the opposite. The history is kept because the reversal
+took a day and the reasoning on both sides is worth having.
 
-## What came down
+## What happened
 
-| Post | Date | Now read it at |
-|---|---|---|
-| A global buildings database, openly published | 2025-11-20 | `/publications/roeck-2025-global-buildings-database/` |
-| Context-specific emissions pathways for EU buildings, in Nature Communications | 2026-09-18 | `/publications/alaux-2026-context-specific-life/` |
-| How much carbon wood and biochar could store | 2026-11-03 | `/publications/mastrucci-2026-carbon-storage-mitigation/` |
-| The Global Whole Life Carbon Tracker is published | 2026-11-30 | `/publications/hsu-2026-global-whole-life-carbon-tracker/` |
+**7 December.** Martin: clean out the news section, no report
+announcements, since a report already appears as a publication. Four posts
+came down, all of them `type: output`, and they were unpublished rather than
+deleted so the decision could be undone.
 
-Each was checked against its publication record before being retired, so
-nothing was taken down that had no other home on the site. Two of the four
-linked only to a DOI rather than to our own record, so that check was worth
-doing rather than assuming.
+**8 December.** Martin: add news posts for new papers, reports and project
+updates, reactivate the old ones, keep them brief and link to the projects
+and publications pages.
 
-## How to bring one back
+All four are live again. Nothing was lost, which is the argument for
+unpublishing rather than deleting.
 
-Delete the `published: false` line, and the comment above it, from the file
-in `_posts/`. The files are untouched otherwise. Nothing else is needed:
-posts are listed from the collection, so it reappears in `/news/` and on the
-project and publication pages that reference it.
+## The four that came back
 
-## What else changed with it
+| Post | Date |
+|---|---|
+| A global buildings database, openly published | 2025-11-20 |
+| Context-specific emissions pathways, in Nature Communications | 2026-09-18 |
+| How much carbon wood and biochar could store | 2026-11-03 |
+| The Global Whole Life Carbon Tracker is published | 2026-11-30 |
 
-`_projects/global-whole-life-carbon-tracker.md` had a sentence pointing at
-the GWLCT news item. That link would have 404'd, so the paragraph now sends
-the reader to the publication record alone. It is the only inbound link any
-of the four had.
+## Two posts that are still hidden, and should stay hidden
 
-## The check that now guards this
+Neither came down for the report-announcement rule, so neither came back
+with it:
 
-`docs-check.py` used to treat every post as a page that exists, published or
-not. `posts` keeps unpublished files, unlike `coll`, so a retired post's URL
-stayed in the set of valid link targets: a link to one passed the checker
-and 404'd on the site, with nothing said anywhere.
+- `2026-10-05-example-open-position.md` is a template, not a post.
+- `2026-11-04-hiring-three-positions.md` was taken down on Martin's
+  instruction because `/join/` already did the job.
 
-Unpublished posts now go to `hidden_pages` instead, which is the treatment
-this file already chose for links to unpublished pages - a note rather than
-a failure, because such a link can be deliberate and behind a flag. The note
-is what found the GWLCT link above.
+## Written on 8 December under the new rule
 
-If more posts are retired later, read the notes: each inbound link will be
-listed.
+- `2026-11-26-indicate-life-final-report.md`
+- `2026-12-03-eu27-archetype-dataset-scientific-data.md`
+
+Both are short on purpose: the detail belongs on the publication and project
+pages, and a third copy of it is a third thing to keep right.
+
+## Five publications that have no post, and why not
+
+A news post needs a date, and these five record no publication date
+anywhere in the repository. Dating a post by guessing is the one thing that
+cannot be undone quietly, so they are listed here instead:
+
+- `hamilton-2026-global-status-report`
+- `toth-2026-housing-we-need`
+- `disanto-2026-global-building-data`
+- `shaw-2026-information-landscape-fit`
+- `steinbergermaierhofer-2026-biogenic-carbon-dioxide`
+
+Give any of them a publication date and the post follows.
+
+## What this means for the GWLCT project page
+
+`_projects/global-whole-life-carbon-tracker.md` lost its link to the news
+item on 7 December, because the link would have 404'd once the post was
+hidden, and regained it on 8 December. The checker now treats a link to an
+unpublished post as a note rather than silently accepting it, which is what
+caught that link in the first place.

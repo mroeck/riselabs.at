@@ -140,11 +140,12 @@ The final report was published by DESNZ on 30 November 2026.
 </div>
 
 {%- comment -%}
-  This paragraph pointed at the news item as well until 7 Dec 2026, when
-  the report announcements came off the news section. The link would have
-  404'd. The publication record is where that reading now happens, and it
-  carries the same findings.
+  The news link came out on 7 Dec 2026, when report announcements left the
+  news section, and went back in on 8 Dec when Martin reversed that. The
+  post is live again, so the link resolves.
 {%- endcomment -%}
-<p>Go to
+<p>More on what it found in the
+<a href="/news/2026/global-whole-life-carbon-tracker-published/">news
+item</a>, or go to
 <a href="/publications/hsu-2026-global-whole-life-carbon-tracker/">the
 publication record</a> for the authors, the DOI and the report itself.</p>
