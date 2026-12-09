@@ -39,17 +39,18 @@ with it:
 - `2026-11-04-hiring-three-positions.md` was taken down on Martin's
   instruction because `/join/` already did the job.
 
-## Written on 8 December under the new rule
+## Written under the new rule
 
-- `2026-11-26-indicate-life-final-report.md`
-- `2026-12-03-eu27-archetype-dataset-scientific-data.md`
+- `2026-11-26-indicate-life-final-report.md` (8 December)
+- `2026-12-03-eu27-archetype-dataset-scientific-data.md` (8 December)
+- `2026-05-01-biogenic-carbon-storage-eu-buildings.md` (9 December)
 
-Both are short on purpose: the detail belongs on the publication and project
-pages, and a third copy of it is a third thing to keep right.
+All three are short on purpose: the detail belongs on the publication and
+project pages, and a third copy of it is a third thing to keep right.
 
-## Five publications that have no post, and why not
+## Four publications that have no post, and why not
 
-A news post needs a date, and these five record no publication date
+A news post needs a date, and these four record no publication date
 anywhere in the repository. Dating a post by guessing is the one thing that
 cannot be undone quietly, so they are listed here instead:
 
@@ -57,9 +58,15 @@ cannot be undone quietly, so they are listed here instead:
 - `toth-2026-housing-we-need`
 - `disanto-2026-global-building-data`
 - `shaw-2026-information-landscape-fit`
-- `steinbergermaierhofer-2026-biogenic-carbon-dioxide`
 
 Give any of them a publication date and the post follows.
+
+`steinbergermaierhofer-2026-biogenic-carbon-dioxide` was the fifth on this
+list until 9 December, when Martin asked for the publication to be checked
+at source. The publisher's page gives *Journal of Environmental Management*
+Volume 407, 1 May 2026, article 129794, so the post is dated 1 May 2026 and
+sits in the news list at the point the paper actually appeared, not at the
+point it was written up. The same route would settle the other four.
 
 ## What this means for the GWLCT project page
 
