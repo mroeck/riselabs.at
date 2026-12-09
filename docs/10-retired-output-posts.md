@@ -43,30 +43,45 @@ with it:
 
 - `2026-11-26-indicate-life-final-report.md` (8 December)
 - `2026-12-03-eu27-archetype-dataset-scientific-data.md` (8 December)
-- `2026-05-01-biogenic-carbon-storage-eu-buildings.md` (9 December)
+- `2026-05-07-biogenic-carbon-storage-eu-buildings.md` (9 December)
 
 All three are short on purpose: the detail belongs on the publication and
 project pages, and a third copy of it is a third thing to keep right.
 
-## Four publications that have no post, and why not
+## Four publications that have no post
 
-A news post needs a date, and these four record no publication date
-anywhere in the repository. Dating a post by guessing is the one thing that
-cannot be undone quietly, so they are listed here instead:
+Three of them still have no date:
 
 - `hamilton-2026-global-status-report`
 - `toth-2026-housing-we-need`
 - `disanto-2026-global-building-data`
-- `shaw-2026-information-landscape-fit`
 
-Give any of them a publication date and the post follows.
+Their thumbnails are report covers and a generated tile, none of which
+carry a date. Give any of them a publication date and the post follows.
+
+`shaw-2026-information-landscape-fit` is a fourth, but it is a different
+case: it now has a date. Its title page reads "Available online 11 April
+2026", CC BY, Elsevier. On 9 December Martin asked for the Steinberger
+paper to be checked and said it was fine not to post on the others, so no
+post was written. The date is recorded here so that decision can be taken
+later without the lookup.
 
 `steinbergermaierhofer-2026-biogenic-carbon-dioxide` was the fifth on this
 list until 9 December, when Martin asked for the publication to be checked
-at source. The publisher's page gives *Journal of Environmental Management*
-Volume 407, 1 May 2026, article 129794, so the post is dated 1 May 2026 and
-sits in the news list at the point the paper actually appeared, not at the
-point it was written up. The same route would settle the other four.
+at source.
+
+Two dates turned up and they are not the same. The publisher's page gives
+the issue as *Journal of Environmental Management* Volume 407, 1 May 2026,
+article 129794. The article's own history line, printed on its title page,
+reads "Available online 7 May 2026". Elsevier dates an issue nominally and
+posts articles into it afterwards, so the issue date is the citation date
+and the later one is the day the paper could be read. A news post announces
+the second, so the post is dated 7 May 2026.
+
+Worth knowing for the other four: that history line sits at the foot of the
+title page, and the title page is already in the repository as the
+publication's thumbnail. Where a thumbnail exists, the date may not need
+looking up at all.
 
 ## What this means for the GWLCT project page
 

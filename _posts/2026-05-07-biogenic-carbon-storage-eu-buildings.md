@@ -20,10 +20,12 @@ summary: "Biogenic storage and mineral carbonation, measured against the emissio
 ---
 
 <!-- Added 9 Dec 2026, after Martin asked for the publication to be checked
-     at source and a post prepared. Dated 1 May 2026, the issue date
-     confirmed on the publisher's page (Volume 407, article 129794), not the
-     date of writing. Brief by instruction: the abstract and the DOI are on
-     the publication page and the study is on the project page. -->
+     at source and a post prepared. Two dates are in play: the publisher's
+     page gives the issue as Volume 407, 1 May 2026, while the article's own
+     history line reads "Available online 7 May 2026". The second is when
+     the paper could actually be read, so the post carries it. Brief by
+     instruction: the abstract and the DOI are on the publication page and
+     the study is on the project page. -->
 
 Our paper in the *Journal of Environmental Management* puts numbers on how
 much carbon dioxide the EU building stock holds, and sets them against what
