@@ -16,6 +16,8 @@ partners:
   - worldgbc
 projects:
   - indicate-life
+thumbnail: /assets/img/pubs/allacker-2026-from-data-to-decisions-title.webp
+thumbnail_credit: "Cover © the authors, CC-BY licence"
 rise_tier: core
 ---
 
