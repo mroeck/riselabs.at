@@ -16,6 +16,8 @@ partners:
   - desnz
 projects:
   - global-whole-life-carbon-tracker
+thumbnail: /assets/img/pubs/hsu-2026-global-whole-life-carbon-tracker-title.webp
+thumbnail_credit: "Cover © the authors, CC-BY licence"
 rise_tier: core
 ---
 
