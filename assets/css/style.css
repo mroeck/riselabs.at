@@ -1676,9 +1676,6 @@ body.surfaces-gradient .cta-band {
 }
 .engage-label a { color: inherit; text-decoration: none; }
 .engage-label a:hover { text-decoration: underline; }
-/* In the list shape on /expertise/ the label runs inline before the title,
-   so it needs none of the block spacing above. */
-.findings .engage-label { display: inline; margin: 0 !important; }
 
 /* The two lines under the grid, and the last row. */
 .engage-more { margin: .6rem 0 0; font-size: .92rem; color: var(--ink-soft); }
@@ -1716,10 +1713,6 @@ body.surfaces-gradient .cta-band {
 }
 .engage .engage-go { padding-top: .4rem; }
 .engage .engage-go a { font-size: .88rem; font-weight: 500; }
-
-/* The same examples in the list shape on /expertise/, where they follow the
-   description inline rather than sitting in a card. */
-.findings .engage-eg { color: var(--ink-soft); }
 
 .band-lede { max-width: var(--measure); }
 
@@ -1853,18 +1846,6 @@ body.surfaces-gradient .cta-band {
   font-size: .9em;
 }
 
-@media (max-width: 52rem) {
-  .svc-grid { grid-template-columns: 1fr; gap: 1.6rem; }
-}
-
-@media (max-width: 52rem) {
-  .svc-side {
-    border-left: 0;
-    border-top: 1px solid var(--rule);
-    padding: 1.1rem 0 0;
-  }
-}
-
 /* ---------- testimonials ---------- */
 
 .quotes {
@@ -1909,14 +1890,6 @@ body.surfaces-gradient .cta-band {
   color: var(--ink-soft);
   opacity: .85;
 }
-
-#teamlist h2 {
-  margin: 2.8rem 0 .3rem;
-  padding-top: 1.6rem;
-  border-top: 1px solid var(--rule);
-  font-size: 1.15rem;
-}
-#teamlist h2 + .muted { margin-top: 0; max-width: 44ch; }
 
 /* ---------- partner tally ---------- */
 
@@ -2281,7 +2254,6 @@ table.listing td.t-partner .t-logo,
   background: var(--accent); border-color: var(--accent);
   color: var(--btn-ink); font-weight: 600;
 }
-@media (max-width: 30rem) { .themebar-label { flex: 0 0 100%; margin: 0; } }
 
 /* ---------- expertise ---------- */
 
@@ -2703,15 +2675,12 @@ body.photo-mono .pcard-img.no-tone::after { content: none; }
    result reads as a rendering fault rather than as a style. */
 .pcard-img,
 .pcard-img img,
-.pcard-img-empty,
 .xfield-img img,
-.xfield-img-empty,
 .people .pc-face,
 .person-head .portrait,
 .dl-thumb,
 .dl-thumb img,
 .fig img,
-.tile,
 .cite-thumb,
 .cite-thumb img,
 .cite-tile {

@@ -1917,6 +1917,53 @@ file, data file and script prove unused. Expected visual change: none.
 - **Done when:** the visual check shows no differences, `docs-check` passes,
   and the pull request lists what was removed and the bytes saved.
 
+#### What Q3 actually found (29 December 2026)
+
+The CSS list above was written against an older stylesheet. Six of the
+things it names had already gone, presumably in Q1: `.lessons`,
+`.cols .num`, `.projects .role`, `.facts-cite`, `.person-also` and the
+`.service` rule. The `.svc-*` block was not 85 lines but eight, two media
+queries holding `.svc-grid` and `.svc-side`. What was left came to 31 lines.
+
+A note on method, because this is the third attempt at the CSS and the
+first two both deleted live rules. Searching for a class name finds prose:
+"service", "role", "num", "tile" and "lessons" are ordinary English and all
+appear in project write-ups and template comments, which made dead rules
+look used. Searching only for literals misses a class a template assembles,
+as `place-{{ im.slot }}` assembles `place-wide`, which is how `.place-wide`
+and `.place-small img` came to be deleted while live.
+
+`check-class-use.py` now answers the question properly. It looks only where
+a class can actually come from: a token inside a `class="…"` attribute, a
+token handed to `classList` or used as a `.foo` selector in a script, a
+static prefix joined to something worked out at run time, and a literal in
+a template with comments stripped, which is what catches a class built in a
+Liquid capture. It was validated before use against ten classes known to be
+live, `place-wide`, `portraits-bw`, `photo-mono` and `surfaces-gradient`
+among them, and reported every one of them used.
+
+**Left for Martin rather than done:**
+
+- **The 13 markup classes the checker lists.** Three should stay whatever
+  the rule says: `embeddable-buttondown-form` is Buttondown's own hook,
+  `venue` labels the journal name in a citation and is worth keeping as a
+  handle, and `wide` is evidence of an open bug, since every post hero asks
+  for `wide="true"` and no rule makes anything wide. Deleting `wide` would
+  erase the trace of a feature that was meant to exist. `place-` in that
+  list is not a class at all, only the static part of `place-{{ … }}`.
+  The rest are candidates, but removing a class from markup is the kind of
+  change nobody notices going wrong, so they want a decision rather than a
+  sweep.
+- **`assets/img/rise-signet-white.png`**, unreferenced but a brand asset.
+  Cheap to keep, annoying to recover.
+- **The empty facts box.** `_layouts/post.html` renders
+  `<dl class="facts opening-facts">` on every post, not only on openings,
+  and `.facts` carries a top and a bottom border with padding between them.
+  On an ordinary news item that is a pair of rules floating in the sidebar
+  with nothing between them. The empty conditional Q3 deleted looks like
+  someone starting to guard this and stopping. Fixing it changes what a
+  visitor sees, so it is not Q3's to do.
+
 ### Q4 Split the stylesheet into Sass layers
 
 - **Files:** `assets/css/style.css` → `assets/css/style.scss` (front matter
@@ -2541,7 +2588,8 @@ needs them:
 
 - The `style="list"` branch of `_includes/engagement.html` is still there.
   v4 says to drop it "which nothing uses after W2", and /expertise/ still
-  uses it today.
+  uses it today. **Q3 dropped it on 29 December 2026**, once both callers
+  had been asking for cards for two months.
 - `docs-check.py` already fails an unknown slug in `engagement.yml`
   `examples`, which W1 and W4 both ask for.
 
