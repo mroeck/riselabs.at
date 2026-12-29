@@ -21,10 +21,12 @@
 
 {%- assign slug = include.pa.slug -%}
 
-{%- assign as_client  = site.projects | where_exp: "p", "p.clients contains slug" -%}
-{%- assign as_partner = site.projects | where_exp: "p", "p.partners contains slug" -%}
-
-{%- comment -%} counted once if they are client and collaborator both {%- endcomment -%}
+{%- comment -%}
+  Counted once if they are client and collaborator both. Two where_exp
+  filters used to run above this loop as well, one for each role, and
+  nothing read either result: the loop below was already doing the whole
+  job. Q3 removed them.
+{%- endcomment -%}
 {%- assign n_projects = 0 -%}
 {%- for p in site.projects -%}
   {%- if p.clients contains slug or p.partners contains slug -%}

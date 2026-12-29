@@ -51,9 +51,6 @@ image: /assets/img/social/rise-default.png
 twitter:
   card: summary_large_image
 
-# Underlined automatically wherever it appears in a publication line.
-author_cite: "Röck M"
-
 # Setting this makes the "Datenschutz" link appear in the footer and the
 # data-protection section appear at the foot of the Impressum.
 privacy_url: "/datenschutz/"
@@ -225,5 +222,8 @@ exclude:
   - fetch-abstracts.py  # pulls abstracts from Zotero/Crossref
   - add-logos.py        # downloads and normalises partner logos
   - logo-sources.txt    # the list it reads
+  - add-titles.py       # writes short_title into publications
+  - grab-title-page.py  # rebuilds a first page from two browser screenshots
+  - check-class-use.py  # asks whether a CSS class is really unused
   - visual-check        # Phase Q before/after screenshots - tooling, not a page
   - .github             # the workflows that run those checks

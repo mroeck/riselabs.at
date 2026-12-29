@@ -26,16 +26,6 @@ layout: default
 <div class="wrap article">
 <div class="article-main post-body">
 
-  {%- comment -%}
-    Openings carry their terms in a facts box at the top. Austrian law
-    requires a job advertisement to state the minimum pay with a time unit,
-    so pay_min and pay_unit are rendered here rather than left to the body
-    text, where they could be forgotten. docs-check.py fails a published
-    opening that is missing any required field.
-  {%- endcomment -%}
-  {%- if page.type == "opening" %}
-  {%- endif %}
-
   {{ content }}
 
   {%- if page.figures.size > 0 %}
@@ -49,6 +39,18 @@ layout: default
 </div>
 
 <aside class="article-side">
+  {%- comment -%}
+    Openings carry their terms in this facts box. Austrian law requires a job
+    advertisement to state the minimum pay with a time unit, so pay_min and
+    pay_unit are rendered here rather than left to the body text, where they
+    could be forgotten. docs-check.py fails a published opening that is
+    missing any required field.
+
+    The comment sat higher up until Q3, in the post body, beside a
+    conditional on page.type that had an empty body and so rendered nothing.
+    The conditional has gone; the explanation belongs with the markup it
+    explains.
+  {%- endcomment -%}
   <dl class="facts opening-facts">
     {%- if page.pay_min %}
     <dt>Pay</dt>

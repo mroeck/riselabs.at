@@ -1,5 +1,4 @@
 ---
-layout: post
 type: project
 featured: true
 projects:

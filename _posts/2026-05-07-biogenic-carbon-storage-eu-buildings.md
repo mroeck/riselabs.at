@@ -1,5 +1,4 @@
 ---
-layout: post
 type: output
 people:
   - martin-roeck

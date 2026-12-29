@@ -1,5 +1,4 @@
 ---
-layout: post
 type: event
 # Event fields read from this post's own body.
 event_start: 2026-11-25

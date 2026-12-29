@@ -1,5 +1,4 @@
 ---
-layout: post
 published: false
 type: opening
 title: "We are hiring: Researcher, building stock modelling"

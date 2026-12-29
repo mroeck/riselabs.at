@@ -11,6 +11,11 @@
 /publications/steinbergermaierhofer-2026-biogenic-carbon-dioxide/
 /news/
 /news/#events
+# Two post pages, added in Q3. `_layouts/post.html` was the one layout the
+# list did not cover, so a change to it could not be checked. The first is an
+# ordinary news item, the second an opening, which renders the facts box.
+/news/2026/biogenic-carbon-storage-eu-buildings/
+/news/2026/opening-junior-scientist-whole-life-carbon/
 /partners/
 /partners/bpie/
 /join/
