@@ -47,6 +47,8 @@ links:
     url: "https://scholar.google.com/citations?user=v0Pwb1cAAAAJ&hl=de"
   - title: ORCID
     url: "https://orcid.org/0000-0003-2940-1230"
+  - title: ScholarlyIndex
+    url: "https://scholarlyindex.com/scholar/SI-f79947d8dab69f1b"
   - title: Bluesky
     url: "https://bsky.app/profile/martinroeck.bsky.social"
 ---
