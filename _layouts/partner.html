@@ -24,7 +24,6 @@ layout: default
 
   {%- assign as_client  = site.projects | where_exp: "p", "p.clients contains page.slug" -%}
   {%- assign as_partner = site.projects | where_exp: "p", "p.partners contains page.slug" -%}
-  {%- assign all_projects = as_client | concat: as_partner -%}
   {%- assign pubs = site.publications | where_exp: "p", "p.partners contains page.slug" | sort: "year" | reverse -%}
   {%- comment -%}
     News & events naming this partner. This was missing: the layout computed

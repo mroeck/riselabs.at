@@ -435,7 +435,7 @@ permalink: /
     increasingly, social impacts, and every scale from a single building to
     national and global building stocks. Tell us the decision in front of
     you, and we will tell you what evidence would hold up.</p>
-    {% include engagement.html style="cards" %}
+    {% include engagement.html %}
     {% include engagement-more.html %}
 
     {%- assign openings = site.posts | where: "type", "opening" -%}
