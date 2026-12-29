@@ -413,7 +413,6 @@ file (which also changes its URL, so do it before publishing).
 
 ```markdown
 ---
-layout: post
 type: output
 featured: false
 title: "The headline"
@@ -429,7 +428,7 @@ The body of the post.
 
 | Field | Required | Notes |
 |---|---|---|
-| `layout` | yes | Always `post` |
+| `layout` | no | `_config.yml` sets it to `post` for everything in `_posts/`. Q3 took the line out of all 22 posts rather than repeat it. Write it only to use a different layout |
 | `type` | yes | A `slug` from `_data/post_types.yml`: `event`, `project`, `output` or `opening`. The card shows that type's `label` ("Project update", not `project`), the tab shows its `plural`, and `docs-check.py` fails a type the file does not declare |
 | `event_start` | events | `YYYY-MM-DD`. Puts the event in "Coming up" and the date on its tile |
 | `event_end` | no | Defaults to `event_start`. What "Coming up" uses to decide the event has passed |

@@ -1,5 +1,4 @@
 ---
-layout: post
 type: opening
 title: "Global Partnerships and Programmes Lead"
 summary: "Lead the partnerships and global programmes that move whole life carbon from research into policy and markets. Two years, Vienna, 80 to 100%."

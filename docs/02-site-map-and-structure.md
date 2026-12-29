@@ -197,7 +197,6 @@ Worth knowing about, rarely worth changing:
 | `title`, `tagline`, `description` | Browser tab, search results, social previews |
 | `url`, `baseurl` | The live address. Leave alone |
 | `email`, `linkedin`, `scholar` | Used in the footer and contact blocks |
-| `author_cite` | `"Röck M"` - underlined automatically in every author list |
 | `privacy_url` | Setting it adds the Datenschutz link to the footer |
 | `newsletter_action` | The Buttondown form endpoint |
 | `nav` | The main menu. Order here is order on screen |

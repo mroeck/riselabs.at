@@ -1,5 +1,4 @@
 ---
-layout: post
 type: event
 # From the E4CA programme's grouping message of 4 Nov 2026. The session runs
 # 14:00 to 15:00 Antalya time (GMT+3), which is 12:00 in Vienna; the repo has

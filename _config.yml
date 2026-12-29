@@ -51,9 +51,6 @@ image: /assets/img/social/rise-default.png
 twitter:
   card: summary_large_image
 
-# Underlined automatically wherever it appears in a publication line.
-author_cite: "Röck M"
-
 # Setting this makes the "Datenschutz" link appear in the footer and the
 # data-protection section appear at the foot of the Impressum.
 privacy_url: "/datenschutz/"

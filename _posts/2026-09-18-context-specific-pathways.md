@@ -1,5 +1,4 @@
 ---
-layout: post
 type: output
 projects:
   - analysis-of-life-cycle-greenhouse

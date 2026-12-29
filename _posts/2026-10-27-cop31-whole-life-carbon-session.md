@@ -1,5 +1,4 @@
 ---
-layout: post
 type: event
 # Event fields (N6, 2 Nov 2026), read from this post's own body.
 # H8 answered by Martin on 3 Nov 2026: both sessions are on 16 November, and

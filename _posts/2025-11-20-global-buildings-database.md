@@ -1,5 +1,4 @@
 ---
-layout: post
 type: output
 projects:
   - global-building-data-initiative

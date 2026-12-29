@@ -1,5 +1,4 @@
 ---
-layout: post
 published: false        # taken down 4 Nov 2026, see the note below
 type: news
 featured: true
